@@ -42,7 +42,7 @@ I am an Engineer, a passionate Photographer, and Dad. On Github, you will find s
         <img src="fuchs-showcase.png" alt="Fuchs — a Markdown editor for macOS with a built-in AI writing agent" width="100%">
       </a>
       <h3><a href="https://github.com/reevik/Fuchs">Fuchs</a></h3>
-      An agentic Markdown editor for macOS — Live Preview with charts, diagrams and math, Obsidian-style vaults, and a writing agent, powered by Paw, that reviews and edits your notes with you. <a href="https://github.com/reevik/Fuchs/releases/latest">Download →</a>
+      An agentic Markdown editor for macOS — Live Preview with charts, diagrams and math, Obsidian-style vaults, and a built-in writing agent on your own models that reviews your notes, answers inline comments and finds web references. <a href="https://github.com/reevik/Fuchs/releases/latest">Download →</a>
     </td>
     <td width="50%" align="center" valign="top">
       <br>
